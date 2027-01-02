@@ -1,0 +1,18 @@
+{
+  "id": "it.airgap.vault.orivon-port",
+  "name": "AirGap Vault",
+  "domain": "airgapvault.orivonstack.eth",
+  "framework": "angular",
+  "build": {
+    "command": "yarn build:electron:prod",
+    "output": "www"
+  },
+  "out": "dist-orivon",
+  "capabilities": {},
+  "gate": {
+    "title": "AirGap Vault",
+    "description": "A wallet for an offline device. This build has no secure storage: do not create a secret you rely on",
+    "address": "airgapvault.orivonstack.eth"
+  },
+  "ipns": "k51qzi5uqu5dmhqqwks2m6pev89dabyb0yaanc12w0w3v2kccp9b8jiwa038zv"
+}
