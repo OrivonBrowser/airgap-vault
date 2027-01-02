@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core'
 
 import { ErrorCategory, handleErrorLocal } from './../error-handler/error-handler.service'
+import { showNotSecuredNotice } from './not-secured-notice'
 import { SecureStorage } from './secure-storage.service'
 
 @Injectable({
@@ -11,6 +12,7 @@ export class SecureStorageServiceMock {
 
   constructor() {
     console.log('SecureStorageServiceMock constructor')
+    showNotSecuredNotice()
   }
 
   public isDeviceSecure(): Promise<any> {
